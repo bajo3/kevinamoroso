@@ -486,6 +486,7 @@ h1, h2, h3, h4 { line-height: 1.12; letter-spacing: -.02em; color: var(--tinta);
   display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
   padding-block: 26px; border-top: 1px solid rgba(255,255,255,.10); font-size: 13px; color: #86847F;
 }
+.footer__bottom a { font-size: inherit; }
 
 /* ---------- WhatsApp flotante ---------- */
 .wa-flotante {
